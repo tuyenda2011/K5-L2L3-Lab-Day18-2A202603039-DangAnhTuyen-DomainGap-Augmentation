@@ -1,0 +1,306 @@
+{
+  "source": "data/prelabel/train.xml",
+  "output": "results/train_labels.xml",
+  "provenance": "AI-assisted visual review of all 30 training images, including enlarged crops. This is not a record of the student's independent review.",
+  "index_reference": "All indices below are zero-based box indices in the original source XML.",
+  "remove": {
+    "r045.jpg": {
+      "indices": [
+        7
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r047.jpg": {
+      "indices": [
+        5,
+        6
+      ],
+      "reason": "Camera vehicle hood; overlapping false positives."
+    },
+    "r049.jpg": {
+      "indices": [
+        3
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r050.jpg": {
+      "indices": [
+        2,
+        3
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r053.jpg": {
+      "indices": [
+        2,
+        3
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r054.jpg": {
+      "indices": [
+        4,
+        5
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r056.jpg": {
+      "indices": [
+        1,
+        2
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r058.jpg": {
+      "indices": [
+        6,
+        7,
+        8
+      ],
+      "reason": "Boxes 6 and 7 cover the camera vehicle hood; box 8 duplicates the white vehicle in box 3."
+    },
+    "r060.jpg": {
+      "indices": [
+        1
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r061.jpg": {
+      "indices": [
+        2,
+        3
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r062.jpg": {
+      "indices": [
+        2,
+        3
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r064.jpg": {
+      "indices": [
+        6,
+        7
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r066.jpg": {
+      "indices": [
+        2,
+        3
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r067.jpg": {
+      "indices": [
+        5,
+        6
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r068.jpg": {
+      "indices": [
+        9,
+        10
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r069.jpg": {
+      "indices": [
+        12
+      ],
+      "reason": "Camera vehicle hood."
+    },
+    "r077.jpg": {
+      "indices": [
+        5,
+        6
+      ],
+      "reason": "Box 5 covers a hedge/shadow without a clear vehicle; box 6 duplicates the rear of the foreground Prius in box 2."
+    }
+  },
+  "update": [
+    {
+      "image": "r058.jpg",
+      "index": 5,
+      "bounds": [
+        341,
+        127,
+        355,
+        164
+      ],
+      "reason": "The original box enclosed mostly the legs; include the pedestrian's upper body."
+    },
+    {
+      "image": "r062.jpg",
+      "index": 1,
+      "bounds": [
+        418,
+        147,
+        450,
+        156
+      ],
+      "reason": "Separate the blue parked vehicle from the white vehicle immediately to its right; only the visible portion above the hedge is boxed."
+    }
+  ],
+  "add": [
+    {
+      "image": "r053.jpg",
+      "label": "car",
+      "bounds": [
+        130,
+        124,
+        201,
+        147
+      ],
+      "reason": "Missing white semi-truck partly hidden by bushes and a pole on the opposite carriageway."
+    },
+    {
+      "image": "r056.jpg",
+      "label": "car",
+      "bounds": [
+        173,
+        136,
+        195,
+        158
+      ],
+      "reason": "Missing approaching white van beside the roadworks cones."
+    },
+    {
+      "image": "r058.jpg",
+      "label": "person",
+      "bounds": [
+        323,
+        128,
+        341,
+        163
+      ],
+      "reason": "Missing left pedestrian crossing the street."
+    },
+    {
+      "image": "r058.jpg",
+      "label": "person",
+      "bounds": [
+        373,
+        125,
+        387,
+        163
+      ],
+      "reason": "Missing right pedestrian at the curb, with a red/orange upper garment."
+    },
+    {
+      "image": "r059.jpg",
+      "label": "car",
+      "bounds": [
+        213,
+        127,
+        236,
+        147
+      ],
+      "reason": "Missing white truck on the opposite carriageway."
+    },
+    {
+      "image": "r062.jpg",
+      "label": "car",
+      "bounds": [
+        450,
+        148,
+        480,
+        156
+      ],
+      "reason": "Separate visible white parked vehicle above the hedge at the right edge."
+    },
+    {
+      "image": "r064.jpg",
+      "label": "car",
+      "bounds": [
+        467,
+        160,
+        480,
+        213
+      ],
+      "reason": "Missing nearby parked car fragment at the right image edge."
+    }
+  ],
+  "uncertain": [
+    {
+      "image": "r045.jpg",
+      "note": "Distant overlapping vehicles near the traffic island are small; original vehicle boxes retained."
+    },
+    {
+      "image": "r056.jpg",
+      "note": "Additional distant vehicles behind roadworks cones are difficult to separate; no speculative boxes added for them."
+    },
+    {
+      "image": "r062.jpg",
+      "note": "The hedge hides most of the two parked vehicles; boxes cover only the visible upper portions."
+    },
+    {
+      "image": "r063.jpg",
+      "note": "The small open utility vehicle/cart in the road has an ambiguous subtype; retain its original car label pending human confirmation."
+    },
+    {
+      "image": "r077.jpg",
+      "note": "The removed right-side box covered a dark hedge region; confirm this region on the original image."
+    }
+  ],
+  "reviewed_images": [
+    "r045.jpg",
+    "r046.jpg",
+    "r047.jpg",
+    "r048.jpg",
+    "r049.jpg",
+    "r050.jpg",
+    "r051.jpg",
+    "r052.jpg",
+    "r053.jpg",
+    "r054.jpg",
+    "r055.jpg",
+    "r056.jpg",
+    "r057.jpg",
+    "r058.jpg",
+    "r059.jpg",
+    "r060.jpg",
+    "r061.jpg",
+    "r062.jpg",
+    "r063.jpg",
+    "r064.jpg",
+    "r065.jpg",
+    "r066.jpg",
+    "r067.jpg",
+    "r068.jpg",
+    "r069.jpg",
+    "r071.jpg",
+    "r073.jpg",
+    "r075.jpg",
+    "r077.jpg",
+    "r079.jpg"
+  ],
+  "summary": {
+    "images": 30,
+    "original_boxes": 177,
+    "unchanged": 144,
+    "adjusted": 2,
+    "added": 7,
+    "removed": 31,
+    "final_boxes": 153,
+    "classes": {
+      "car": 140,
+      "person": 13
+    }
+  },
+  "official_lab_edits": {
+    "giữ nguyên": 144,
+    "chỉnh": 1,
+    "thêm": 8,
+    "xóa": 32
+  },
+  "counting_note": "The lab matches edited boxes with IoU >= 0.5. Expanding the r058 pedestrian box is counted as one deletion and one addition by the lab, rather than one coordinate edit.",
+  "validation": {
+    "official_cvat_parser": "passed",
+    "lab_labels_command": "passed",
+    "yolo_export": "passed: test_real 24 images and real_train 30 images, with matching label files and normalized coordinates"
+  }
+}
