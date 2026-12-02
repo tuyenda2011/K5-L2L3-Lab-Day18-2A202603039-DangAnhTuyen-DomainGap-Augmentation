@@ -1,0 +1,81 @@
+{
+  "name": "thu4",
+  "seed": 0,
+  "config": {
+    "note": "Thêm mosaic vào cấu hình thu3 để kiểm tra tác động của ghép ảnh lên AP50 thật.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 95,
+  "labels": "ce0820e0face",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 20,
+        "tp": 12,
+        "fp": 9,
+        "ap50": 43.2,
+        "recall": 60.0,
+        "precision": 57.1
+      },
+      "car": {
+        "support": 103,
+        "tp": 68,
+        "fp": 22,
+        "ap50": 68.5,
+        "recall": 66.0,
+        "precision": 75.6
+      },
+      "all": {
+        "support": 123,
+        "tp": 80,
+        "fp": 31,
+        "ap50": 55.9,
+        "recall": 65.0,
+        "precision": 72.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

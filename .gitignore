@@ -1,12 +1,37 @@
+# Local Python environments and generated caches
 .venv/
+venv/
 __pycache__/
 *.py[cod]
-.DS_Store
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.cache
+
+# Local settings and credentials
 .env
 .env.*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Training workspace and model artifacts: do not submit
 /work/
-*.cache
-*.zip
+/runs/
 *.pt
 *.pth
 *.onnx
+*.ckpt
+*.safetensors
+*.engine
+
+# Downloaded result bundles: extract and submit their required contents
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Keep REPORT.md, experiments/, results/ and datasets/ tracked.
+# Their JSON, XML, images, labels and train.txt files are required deliverables.
